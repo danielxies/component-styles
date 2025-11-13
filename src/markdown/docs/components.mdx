@@ -1,0 +1,59 @@
+---
+title: Components
+description: Browse all available component styles organized by theme.
+---
+
+Explore our collection of components organized by design style.
+
+<div className="not-prose">
+  <Accordion type="multiple" className="space-y-3 mt-6">
+    <AccordionItem value="neo-brutalism">
+      <AccordionTrigger className="text-left">
+        <div>
+          <div className="font-heading font-bold text-base">Neo-brutalism</div>
+          <div className="text-sm font-base text-foreground opacity-70 mt-0.5">Bold, high-contrast design with thick borders and strong shadows</div>
+        </div>
+      </AccordionTrigger>
+      <AccordionContent>
+        <div className="grid gap-2 mt-2">
+          {[
+            { name: "Button", href: "/docs/button" },
+            { name: "Card", href: "/docs/card" },
+          ].map((component) => (
+            <a
+              key={component.name}
+              href={component.href}
+              className="block px-3 py-2 text-sm font-base text-foreground hover:text-main transition-colors"
+            >
+              {component.name}
+            </a>
+          ))}
+        </div>
+      </AccordionContent>
+    </AccordionItem>
+
+    <AccordionItem value="neumorphism">
+      <AccordionTrigger className="text-left">
+        <div>
+          <div className="font-heading font-bold text-base">Neumorphism</div>
+          <div className="text-sm font-base text-foreground opacity-70 mt-0.5">Soft, extruded plastic look with subtle 3D effects</div>
+        </div>
+      </AccordionTrigger>
+      <AccordionContent>
+        <div className="grid gap-2 mt-2">
+          {[
+            { name: "Image Card", href: "/docs/image-card" },
+          ].map((component) => (
+            <a
+              key={component.name}
+              href={component.href}
+              className="block px-3 py-2 text-sm font-base text-foreground hover:text-main transition-colors"
+            >
+              {component.name}
+            </a>
+          ))}
+        </div>
+      </AccordionContent>
+    </AccordionItem>
+  </Accordion>
+</div>
