@@ -42,7 +42,7 @@ export default function Home() {
             <div className="min-w-[407px] max-w-[407px] mx-auto">
               <h1 className="leading-[0.92] text-center lowercase">
                 hi, im daniel. <br />
-                i really like ts components
+                here r my fav components
               </h1>
 
               <div className="leading-[1.0] text-center lowercase md:mt-[45px] md:mb-[35px] sm:mt-[43px] my-[32px] sm:mb-10 2xl:text-[26.1px] xl:text-[20.88px] lg:text-[20.88px] md:text-[20.88px] sm:text-[17.4px] text-[17.4px]">
